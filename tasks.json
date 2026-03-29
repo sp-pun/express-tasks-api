@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1774814036133,
+    "text": "Learn REST APIs",
+    "completed": true,
+    "createdAt": "2026-03-29T19:53:56.133Z"
+  },
+  {
+    "id": 1774814145939,
+    "text": "Build a REST API",
+    "completed": false,
+    "createdAt": "2026-03-29T19:55:45.939Z"
+  }
+]
